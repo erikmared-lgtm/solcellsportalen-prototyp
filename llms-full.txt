@@ -702,7 +702,7 @@ Källa: https://norsolis.com/solcellsbatteri.html
 |---|---|---|---|
 | Grönt avdrag batteri | 50 % av arbete och material | Skatteverket | läst 2026-10-22 |
 | Tak för avdraget | 50 000 kr per person och år | Skatteverket | läst 2026-10-22 |
-| Stödtjänster | Endast via BSP | Svenska kraftnät | odaterad |
+| Stödtjänster | Endast via BSP | Svenska kraftnät | läst 2026-12-01 |
 <!-- /AEO -->
 
 Ett solcellsbatteri lagrar el som solcellerna producerar men som inte används just då, så att den kan användas senare. Batterier har på kort tid blivit en självklar del av många solcellsaffärer. Enligt Svensk Solenergi erbjuder i princip alla solcellsinstallatörer i dag batterilösningar, och en majoritet av anläggningarna installeras som hybridanläggningar med både solceller och batteri. Här går vi igenom vad ett batteri kan göra, vad det finns för stöd och vad du bör tänka på.
