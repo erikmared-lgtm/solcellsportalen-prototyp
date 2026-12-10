@@ -692,7 +692,7 @@ Källa: https://norsolis.com/solcellsbatteri.html
 <!-- AEO -->
 **Senast uppdaterad:** 2026-11-24
 
-> **Kort svar: Kan jag lägga till batteri till befintliga solceller?** Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). Batteriet kan kopplas på likströmssidan via en hybridväxelriktare, eller läggas till bredvid den växelriktare du har. En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. Innan arbetet påbörjas ska en skriftlig föranmälan göras till elnätsbolaget. Färdiganmälan görs av elinstallationsföretaget (Elsäkerhetsverket). Grönt avdrag ger 50 procent av kostnaden för arbete och material, inom taket 50 000 kronor per person och år.
+> **Kort svar: Kan jag lägga till batteri till befintliga solceller?** Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs hela guiden om batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
 
 > **Kort svar: Vad kostar ett solcellsbatteri och hur stort är avdraget?** Det finns ingen officiell prisstatistik för hembatterier i Sverige. Publicerade paketpriser från namngivna installatörer, lästa 2026-11-24, ligger på 3 122–10 082 kronor per kWh efter grönt avdrag (se Publicerade priser). Priset beror på kapacitet (kWh), växelriktare, installation och om reservkraft ingår. Skattereduktionen för grön teknik ger 50 procent av kostnaden för arbete och material vid installation av system för lagring av egenproducerad el, inom taket på 50 000 kronor per person och år. Vid fast pris räknas 97 procent av totalpriset som arbete och material, alltså i praktiken 48,5 procent av totalpriset, högst 50 000 kronor per person och år (Skatteverket).
 
@@ -740,7 +740,7 @@ PowerUp Electrics visar priset efter 50 procent grönt avdrag. Ordet från betyd
 
 ## Kan jag lägga till batteri till befintliga solceller?
 
-Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). [Läs guiden: Batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
+Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs hela guiden om batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
 
 ## Vad kan ett solcellsbatteri användas till?
 
@@ -800,9 +800,6 @@ Det beror på din elanvändning, ditt elnätsföretags avgifter och vad du kan f
 
 **Kan jag sälja stödtjänster själv till Svenska kraftnät?**
 Nej. Det går bara via ett företag som är BSP eller underleverantör till en BSP.
-
-**Kan jag lägga till batteri till befintliga solceller?**
-Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). Batteriet kan kopplas på likströmssidan via en hybridväxelriktare, eller läggas till bredvid den växelriktare du har. En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. Innan arbetet påbörjas ska en skriftlig föranmälan göras till elnätsbolaget. Färdiganmälan görs av elinstallationsföretaget (Elsäkerhetsverket). Grönt avdrag ger 50 procent av kostnaden för arbete och material, inom taket 50 000 kronor per person och år.
 
 **Vad är skillnaden mellan AC-kopplat och DC-kopplat batteri?**
 Vid DC-koppling sitter batteriet på likströmssidan. Energimyndighetens marknadsöversikt, skriven av RISE 2019-11-21, beskriver en hybridväxelriktare som även kan ladda och ladda ur ett batteri. I RISE provning 2021 var ett batteri kopplat på likströmssidan av en hybridväxelriktare. Samma översikt skriver att flera så kallade hybridväxelriktare inte har solcellsfunktionen inbyggd, utan är ett tillägg till en traditionell strängväxelriktare. Energy Policy WA (september 2025) kallar det tillägget AC-koppling: egen batteriväxelriktare på växelströmssidan, och ett extra omvandlingssteg när solel lagras. Faktabladet skriver att AC-kopplade system är något mindre effektiva. De svenska källorna anger ingen procentsiffra.
