@@ -24,14 +24,14 @@
 - [Solcellernas historia – från 1839 till i dag](https://norsolis.com/solcellernas-historia.html): Solcellernas historia från Becquerels upptäckt 1839 och Einsteins fotoelektriska effekt till Bell Labs kiselcell 1954 och dagens solpaneler.
 - [Hur fungerar solceller? Enkel förklaring](https://norsolis.com/sa-fungerar-solceller.html): Hur fungerar solceller? Läs hur solljus blir likström, hur växelriktaren gör växelström och vad som händer med överskottet i elnätet.
 - [Solceller verkningsgrad – teknik och typer](https://norsolis.com/solceller-verkningsgrad.html): Solceller verkningsgrad förklarad: monokristallina, polykristallina och tunnfilm, dagens nivåer och vad som är viktigt när du jämför paneler.
-- [Solceller i Sverige – statistik och utveckling](https://norsolis.com/solceller-i-sverige.html): Solceller i Sverige: från Huvudsta 1984 till 314 579 nätanslutna anläggningar 2025. Officiell statistik, stödens historia och vad som händer nu.
+- [314 579 solcellsanläggningar i Sverige 2025 – statistik](https://norsolis.com/solceller-i-sverige.html): Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar i Sverige, 283 696 av dem under 20 kW – typiska villaanläggningar. Statistik sedan 2016.
 - [Solceller och miljö – klimat, energi, återvinning](https://norsolis.com/solceller-miljo.html): Solceller och miljö: hur snabbt en panel betalar tillbaka energin, vad den består av, hur återvinningen fungerar och vad producentansvaret innebär.
 - [Perovskit solceller, tandem och V2G – framtiden](https://norsolis.com/framtidens-solceller.html): Perovskit solceller och tandemceller slår rekord i labbet. Läs vad som är bevisat, vad som återstår och vad smarta nät och V2G kan betyda.
-- [Smart styrning av solceller och batteri (EMS)](https://norsolis.com/smart-styrning-solceller-batteri.html): Smart styrning (EMS) för solceller och batteri: kvartspriser, egen förbrukning, solprognos, effekttoppar och stödtjänster – och vad du ska fråga om i offerten.
+- [Vad avgör nyttan med smart styrning (EMS) av batteri?](https://norsolis.com/smart-styrning-solceller-batteri.html): Vad smart styrning ger beror på elavtal, nättariff och förbrukning – vi anger ingen siffra. Så fungerar EMS och frågorna du bör ställa i offerten.
 
 ## Länder
 
-- [Solceller i Sverige – statistik och utveckling](https://norsolis.com/solceller-i-sverige.html) (sv-SE): Solceller i Sverige: från Huvudsta 1984 till 314 579 nätanslutna anläggningar 2025. Officiell statistik, stödens historia och vad som händer nu.
+- [314 579 solcellsanläggningar i Sverige 2025 – statistik](https://norsolis.com/solceller-i-sverige.html) (sv-SE): Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar i Sverige, 283 696 av dem under 20 kW – typiska villaanläggningar. Statistik sedan 2016.
 - [Solceller i Norge – Enova-støtte og deling](https://norsolis.com/no-solceller-i-norge.html) (nb-NO): Solceller i Norge 2026: Enova-støtte på 25 prosent, plusskundeordningen, deling av strøm i borettslag og hvor mye solkraft som er bygget.
 - [Solceller i Danmark – regler, afregning og tal](https://norsolis.com/da-solceller-i-danmark.html) (da-DK): Solceller i Danmark 2026: 172.822 nettilsluttede anlæg, øjebliksafregning, produktionselleverandør og hvad der gælder for andelsboligforeninger.
 - [Aurinkopaneelit Suomessa – taloyhtiö ja vähennys](https://norsolis.com/fi-aurinkopaneelit-suomessa.html) (fi-FI): Aurinkopaneelit Suomessa: kapasiteetti 2025, kotitalousvähennys asennustyöstä ja hyvityslaskenta, jolla taloyhtiö jakaa aurinkosähkön asukkaille.
@@ -72,7 +72,7 @@ Källa: https://norsolis.com/solcellernas-historia.html
 # Solcellernas historia – från en laboratorieupptäckt till taket på ditt hus
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-07
+**Senast uppdaterad:** 2026-12-21
 
 > **Kort svar: Vem uppfann solcellen?** Den fotovoltaiska effekten upptäcktes av Edmond Becquerel 1839. Charles Fritts byggde de första solcellerna av selen 1883, men de omvandlade mindre än en procent av solljuset till el. Den första praktiskt användbara kiselsolcellen presenterades av Chapin, Fuller och Pearson vid Bell Labs den 25 april 1954 och klarade ungefär 6 procent.
 
@@ -86,7 +86,7 @@ Källa: https://norsolis.com/solcellernas-historia.html
 | Kiselmoduler, genomsnittlig verkningsgrad | 22,7 % (Q4 2024) | Fraunhofer ISE, Photovoltaics Report | juli 2026 |
 <!-- /AEO -->
 
-Solcellernas historia börjar inte med moderna solpaneler utan i ett franskt laboratorium för snart 190 år sedan. Här går vi igenom de viktigaste stegen, från de första iakttagelserna av att ljus kan skapa elektricitet till den kiselsolcell som ligger till grund för nästan alla paneler som säljs i dag. Alla årtal på sidan är kontrollerade mot källorna längst ned.
+Solcellernas historia börjar inte med moderna solpaneler utan i ett franskt laboratorium för snart 190 år sedan. Här går vi igenom de viktigaste stegen, från de första iakttagelserna av att ljus kan skapa elektricitet till den kiselsolcell som ligger till grund för nästan alla paneler som säljs i dag. Alla årtal på sidan är kontrollerade mot källorna längst ned. Vill du veta vad dagens solceller kan ge på ditt eget tak kan du [räkna på ditt hus i kalkylen](/solcellskalkyl.html).
 
 ## När upptäcktes att ljus kan ge elektricitet?
 
@@ -144,7 +144,7 @@ Fritts selenceller omvandlade mindre än en procent av solljuset till el. Bell L
 Solceller har gått från laboratoriet till hustaken. Vill du veta vad en anläggning skulle kosta för just ert hus?
 **[Offert för villa](/offert-villa)** · **[Offert för BRF](/offert-brf)**
 
-
+Vad som gäller för just en villa, från tak och storlek till färdig anläggning, går vi igenom i [guiden om solceller på villa](/solceller-villa.html).
 
 ## Källor
 - US DOE, Photovoltaics Overview (1997), om satelliter och rymdprogrammets roll: https://www1.eere.energy.gov/ba/pba/pdfs/pv_overview.pdf
@@ -345,14 +345,14 @@ Vilken teknik som passar beror på taket, budgeten och elbehovet. Låt en instal
 
 ---
 
-## Solceller i Sverige – statistik och utveckling
+## 314 579 solcellsanläggningar i Sverige 2025 – statistik
 
 Källa: https://norsolis.com/solceller-i-sverige.html
 
 # Solceller i Sverige – så har solkraften vuxit
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-07
+**Senast uppdaterad:** 2026-12-21
 
 > **Kort svar: Hur många solcellsanläggningar finns det i Sverige?** Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar i Sverige enligt Energimyndigheten. Flest tillkom under 2023, drygt 100 000 anläggningar. Svensk Solenergi anger att solcellerna gav ungefär 5 TWh år 2025, vilket motsvarar 3,7 procent av elanvändningen. Den äldsta anläggningen sitter på ett flerbostadshus i Huvudsta från 1984.
 
@@ -365,7 +365,7 @@ Källa: https://norsolis.com/solceller-i-sverige.html
 | Rekordår för nya anläggningar | 2023, drygt 100 000 | Energimyndigheten | 2026-04-07 |
 <!-- /AEO -->
 
-Solceller i Sverige var länge en nisch. I dag är solkraft en tydlig del av elsystemet. Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar med en sammanlagd installerad effekt på 5 541 MW, enligt Energimyndighetens officiella statistik. Här beskriver vi hur utvecklingen har sett ut, vilka styrmedel som har påverkat den och var marknaden står hösten 2026.
+Solceller i Sverige var länge en nisch. I dag är solkraft en tydlig del av elsystemet. Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar med en sammanlagd installerad effekt på 5 541 MW, enligt Energimyndighetens officiella statistik. Här beskriver vi hur utvecklingen har sett ut, vilka styrmedel som har påverkat den och var marknaden står hösten 2026. Vill du veta vad solceller kan ge på ditt eget tak kan du [räkna på ditt hus i kalkylen](/solcellskalkyl.html).
 
 ## Början: ett flerbostadshus i Huvudsta
 
@@ -399,7 +399,7 @@ Utbyggnaden var som störst 2023, när antalet anläggningar ökade med drygt 10
 
 ## Små anläggningar dominerar i antal, stora växer i effekt
 
-Nästan alla anläggningar är små. Vid slutet av 2025 hade 283 696 anläggningar en effekt under 20 kW, alltså typiska villaanläggningar. 30 705 anläggningar låg mellan 20 kW och 1 000 kW, det spann där många bostadsrättsföreningar, fastighetsbolag och lantbruk finns. Endast 178 anläggningar var större än 1 MW.
+Nästan alla anläggningar är små. Vid slutet av 2025 hade 283 696 anläggningar en effekt under 20 kW, alltså typiska villaanläggningar. 30 705 anläggningar låg mellan 20 kW och 1 000 kW, det spann där många bostadsrättsföreningar, fastighetsbolag och lantbruk finns. Endast 178 anläggningar var större än 1 MW. Hur en villaanläggning planeras, från takyta och storlek till pris och grönt avdrag, går vi igenom i [guiden om solceller på villa](/solceller-villa.html).
 
 Under 2025 förändrades bilden. Enligt Svensk Solenergi minskade den nyinstallerade effekten för villor med 43 procent och för kommersiella anläggningar med 34 procent jämfört med 2024. Den storskaliga solkraften ökade samtidigt med 128 procent. Mellansegmentet, där bostadsrättsföreningarna finns, stod vid årsskiftet för omkring en tredjedel av den installerade effekten.
 
@@ -567,7 +567,7 @@ Källa: https://norsolis.com/solceller-villa.html
 # Solceller på villa – från tak och storlek till färdig anläggning
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-22
+**Senast uppdaterad:** 2026-12-21
 
 > **Kort svar: Hur stor solcellsanläggning behöver en villa och vad kostar den?** Det beror på takyta och elanvändning, men Energimyndigheten använder 5 kW som exempel på en rimlig storlek för en vanlig villa. En sådan anläggning kostar ungefär 92 500 kronor inklusive moms före grönt avdrag. Elinstallationen måste göras av ett registrerat elinstallationsföretag. Begär alltid aktuella offerter eftersom priserna varierar.
 
@@ -588,6 +588,14 @@ Hur mycket en anläggning producerar beror enligt Energimyndigheten på solinstr
 
 Kontrollera också själva taket. Boverket anger att en solelanläggning har en livslängd på 25–30 år och att taket bör hålla minst lika länge. Annars är det klokt att renovera taket i samband med installationen. Boverket rekommenderar även att du utreder om takkonstruktionen klarar den ökade vikten, hur fukt påverkas och hur brandskyddet och räddningstjänstens säkerhet kan främjas.
 
+## Tål taket solceller? Vikt, platta tak och försäkring
+
+Enligt Energimyndigheten är takets hållfasthet sällan ett problem på småhus i Sverige, eftersom husen är byggda för att klara stora snö- och vindlaster. Ett solcellssystem på ett lutande tak väger ungefär 12–15 kg per kvadratmeter, och tak är dimensionerade för att bära 150–350 kg per kvadratmeter i form av snö. Stora platta takytor med mindre än fem graders lutning kan däremot vara svagare i konstruktionen. Är du osäker kan du stämma av med en fackman, till exempel företaget som byggde huset eller lade taket, en konstruktör eller en snickare.
+
+Behöver taket läggas om är det enligt Energimyndigheten ett bra tillfälle att skaffa solceller samtidigt. Det finns också solceller som kan ersätta annat takmaterial.
+
+Fråga ditt försäkringsbolag om solcellsanläggningen ingår i hemförsäkringen och om den påverkar premien. Det förekommer att försäkringsbolag kräver en extern besiktning när installationen är klar.
+
 ## Hur stor anläggning behöver jag?
 
 Energimyndighetens tumregler:
@@ -597,6 +605,10 @@ Energimyndighetens tumregler:
 - En anläggning på 5 kW tar omkring 30 kvadratmeter och ger runt 4 000–5 500 kWh per år i optimalt läge.
 
 Storleken bör utgå både från takytan och från hur mycket el du använder över året. Boverket påpekar att lönsamheten beror på hur mycket av elen du använder själv, eftersom det kostar mer att köpa el än du får när du säljer el. Att använda solelen direkt, till exempel för att ladda elbilen eller köra värmepumpen på dagen, gör därför ofta mer nytta än att sälja den.
+
+## Hur mycket av solelen använder du själv?
+
+Elbehovet i en normal villa är enligt Energimyndigheten ofta störst under morgon och kväll, medan solcellerna producerar som mest mitt på dagen. När produktionen är större än förbrukningen matas överskottet automatiskt in på nätet. Hur din elanvändning ser ut timme för timme kan du begära från elhandelsföretaget eller elnätsföretaget, och ofta finns statistiken i företagens kundportaler. Energimyndigheten nämner laststyrning och batterier som sätt att flytta användningen. Batterier tas upp i [guiden om solcellsbatteri](/solcellsbatteri.html).
 
 ## Vad kostar solceller till en villa?
 
@@ -617,6 +629,12 @@ Priset påverkas av storlek, leverantör, typ av solceller och hur komplicerad i
 ## Hur mycket grönt avdrag får en villaägare?
 
 Skattereduktionen för grön teknik ger 15 procent av kostnaden för arbete och material för ett nätanslutet solcellssystem, och 50 procent för batterilager och laddbox. Avdraget dras direkt på fakturan. Taket är 50 000 kronor per person och år. Vid fast pris räknas 97 procent av totalpriset som arbete och material. Detaljerna finns under fliken Ekonomi och stöd. Vill du se vad det kan betyda för ditt hus kan du räkna med egna siffror i [solcellskalkylen](/solcellskalkyl). Resultatet visas direkt, utan kontaktuppgifter.
+
+## Hur lång är återbetalningstiden för solceller på villa?
+
+Det finns ingen generell återbetalningstid. Den beror på vad anläggningen kostar efter grönt avdrag, hur mycket av solelen du använder själv, vad elen är värd för dig och om du har batteri. Sedan 1 januari 2026 finns ingen skattereduktion för såld el, så den el du använder själv väger tyngst.
+
+Återbetalningstiden är det år då summan av årsnyttan första gången täcker investeringen efter avdrag. Kalkylen räknar utan diskontering, alltså utan ränta. Räkna med dina egna värden i [solcellskalkylen](/solcellskalkyl.html), eller med siffrorna i en offert.
 
 ## Varför ska jag fråga om styrningen?
 
@@ -640,7 +658,7 @@ En åtgärd utan bygglov får inte heller strida mot detaljplanen, och PBL:s kra
 2. **Begär offerter.** Jämför pris per kW och se till att fabrikat och modell för paneler, växelriktare och montagesystem står med.
 3. **Kontrollera företaget.** Elinstallationen ska göras av ett företag som är registrerat hos Elsäkerhetsverket för verksamhetstypen elproduktionsanläggningar.
 4. **Anmälan till elnätsföretaget.** Boverket anger att du ska lämna en slutanmälan till elnätsbolaget när anläggningen är klar och att du inte får starta den förrän du har fått slutgodkännande.
-5. **Kontroll och besiktning.** Elsäkerhetsverket rekommenderar att du begär att kontrollen före drifttagning dokumenteras. Boverket och Energimyndigheten rekommenderar en oberoende besiktning.
+5. **Kontroll och besiktning.** Elsäkerhetsverket rekommenderar att du begär att kontrollen före drifttagning dokumenteras. Energimyndigheten rekommenderar en slutbesiktning av en besiktningsman med erfarenhet från solcellsanläggningar som du själv utser som beställare. Boverket skriver att man gärna kan låta en besiktare besikta anläggningen för att kontrollera att inga fel eller skador har uppstått.
 6. **Sälj överskottet.** Teckna ett avtal för såld el och jämför både köp- och säljpris.
 
 ## Vad gäller för elmätare och nät?
@@ -658,6 +676,27 @@ Energimyndigheten anger ungefär 92 500 kronor inklusive moms för 5 kW, före g
 **Kan jag installera solceller själv?**
 Elinstallationsarbetet, både på likströms- och växelströmssidan, måste göras av ett registrerat elinstallationsföretag enligt Elsäkerhetsverket.
 
+**Hur lång är återbetalningstiden för solceller på villa?**
+Det finns ingen generell återbetalningstid. Den beror på pris efter grönt avdrag, hur mycket av solelen du använder själv, elpriset och om du har batteri. Se avsnittet om återbetalningstid eller räkna i solcellskalkylen.
+
+**Hur mycket grönt avdrag får jag för solceller?**
+Skattereduktionen för grön teknik är 15 % av kostnaden för arbete och material för ett nätanslutet solcellssystem, högst 50 000 kronor per person och år. Vid fast pris räknas 97 % av totalpriset som arbete och material.
+
+**Behöver jag bygglov för solceller på villan?**
+Oftast inte. Solenergianläggningar på högst 11 kW på en- och tvåbostadshus är undantagna från bygglov. Bygglov krävs ändå i vissa fall, till exempel vid detaljplan nära riksintresse för totalförsvaret eller skyddsbestämmelser. Fråga kommunens byggnadskontor innan du beställer.
+
+**Tål mitt tak solceller?**
+Enligt Energimyndigheten är hållfastheten sällan ett problem på småhus. Stäm av med en fackman om du är osäker, särskilt vid platta tak med mindre än fem graders lutning.
+
+**Vilket tak är bäst för solceller?**
+Enligt Energimyndigheten ger ett söderläge med 30–50 graders lutning utan skuggning bäst förutsättningar. Andra riktningar och delvis skuggade tak ger i regel mindre.
+
+**Påverkar solceller min hemförsäkring?**
+Fråga ditt försäkringsbolag om anläggningen ingår i hemförsäkringen och om det påverkar premien. Vissa bolag kräver en extern besiktning när installationen är klar.
+
+**Hur länge håller solceller?**
+Boverket anger en livslängd på 25–30 år för en solelanläggning. Energimyndigheten skriver att solceller oftast håller minst 25–30 år. Taket bör hålla minst lika länge.
+
 ## Se vad ditt tak kan ge
 
 Få ett förslag på dimensionering och pris för just ditt hus.
@@ -674,6 +713,10 @@ Få ett förslag på dimensionering och pris för just ditt hus.
 - Energimyndigheten, Det här ingår i en solcellsanläggning (elmätare): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/
 - Energimyndighetens statistikdatabas, EN0123_1: https://pxexternal.energimyndigheten.se/pxweb/sv/Energimyndighetens_statistikdatabas/Energimyndighetens_statistikdatabas__Officiell_energistatistik__Natanslutna_solcellsanlaggningar/EN0123_1.px/
 - Boverket, Solel – Energiguiden: https://www.boverket.se/sv/energiguiden/energirenovera-smahus/5.valja_atgarder/solel/
+- Energimyndigheten, Så undersöker du taket (läst 2026-12-12): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-taket/
+- Energimyndigheten, Bättre ekonomi med rätt anläggningsstorlek (hämtad 2026-12-12): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/battre-ekonomi-med-ratt-anlaggningsstorlek/
+- Energimyndigheten, Hjälp vid jämförelse av leverantörer och anbud (slutbesiktning, uppdaterad 2026-03-27, läst 2026-12-13): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vad-ska-jag-tanka-pa-vid-inkop-och-val-av-leverantor/hjalp-vid-jamforelse-av-leverantorer-och-anbud/
+- Skatteverket, Så fungerar skattereduktionen för grön teknik (15 % och 50 000 kr läst 2026-12-12): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Skatteverket, Så fungerar skattereduktionen för grön teknik: https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Elsäkerhetsverket, Installera din solcellsanläggning: https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-solceller/installera-din-solcellsanlaggning/
 - Ei, Mikroproduktion av el: https://ei.se/konsument/el/mikroproduktion-av-el
@@ -1064,7 +1107,7 @@ Källa: https://norsolis.com/framtidens-solceller.html
 # Perovskit solceller, tandemceller och smarta nät – vart är solelen på väg?
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-07
+**Senast uppdaterad:** 2026-12-21
 
 > **Kort svar: Vad är perovskit- och tandemsolceller?** Perovskitsolceller är gjorda av material med perovskitstruktur. Laboratorierekordet är 26,9 procent enligt Fraunhofer ISE. En tandemcell har två skikt, ofta perovskit på kisel, och rekordet är 35,2 procent. Rekorden gäller små laboratorieceller, och hållbarheten utomhus är den stora frågan innan tekniken når hustaken i större skala.
 
@@ -1076,7 +1119,7 @@ Källa: https://norsolis.com/framtidens-solceller.html
 | Rekord tandem (labbcell) | 35,2 % | Fraunhofer ISE | odaterad |
 <!-- /AEO -->
 
-Perovskit solceller är en av de mest omtalade nyheterna inom solenergi. Tillsammans med tandemceller, smarta elnät och elbilar som kan leverera el tillbaka till nätet (V2G) kan de förändra hur vi producerar och använder solel. Här skiljer vi på vad som redan är verklighet och vad som fortfarande är forskning, med källor till varje uppgift.
+Perovskit solceller är en av de mest omtalade nyheterna inom solenergi. Tillsammans med tandemceller, smarta elnät och elbilar som kan leverera el tillbaka till nätet (V2G) kan de förändra hur vi producerar och använder solel. Här skiljer vi på vad som redan är verklighet och vad som fortfarande är forskning, med källor till varje uppgift. Vill du veta vad dagens solceller kan ge på ditt eget tak kan du [räkna på ditt hus i kalkylen](/solcellskalkyl.html).
 
 ## Hur snabbt utvecklas perovskitsolceller?
 
@@ -1114,7 +1157,7 @@ För en villaägare eller BRF med solceller kan V2G på sikt betyda att bilen fu
 
 ## Vad betyder det här för dig som ska köpa nu?
 
-Att vänta på nästa teknikgenombrott har en kostnad: under väntetiden producerar taket ingen el. Den som köper i dag får beprövad kiselteknik, som enligt Fraunhofer ISE hade en genomsnittlig modulverkningsgrad på 22,7 procent under fjärde kvartalet 2024. En anläggning som byggs med plats för batteri och smart styrning kan dessutom anpassas när reglerna för energidelning och nätavgifter blir klara.
+Att vänta på nästa teknikgenombrott har en kostnad: under väntetiden producerar taket ingen el. Den som köper i dag får beprövad kiselteknik, som enligt Fraunhofer ISE hade en genomsnittlig modulverkningsgrad på 22,7 procent under fjärde kvartalet 2024. En anläggning som byggs med plats för batteri och smart styrning kan dessutom anpassas när reglerna för energidelning och nätavgifter blir klara. Hur stor en anläggning till en villa behöver vara och vad den kostar i dag beskriver vi i [guiden om solceller på villa](/solceller-villa.html).
 
 ## Vanliga frågor om framtidens solceller
 
@@ -1727,14 +1770,14 @@ Virkjanir undir 100 kW þurfa ekki virkjunarleyfi. Ef tengja á við dreifikerfi
 
 ---
 
-## Smart styrning av solceller och batteri (EMS)
+## Vad avgör nyttan med smart styrning (EMS) av batteri?
 
 Källa: https://norsolis.com/smart-styrning-solceller-batteri.html
 
 # Smart styrning av solceller och batteri – därför spelar styrsystemet roll
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-22
+**Senast uppdaterad:** 2026-12-21
 
 > **Kort svar: Vad gör smart styrning och varför spelar den roll?** Ett styrsystem (EMS) bestämmer när batteriet ska laddas och laddas ur. Det tittar på elpriset per kvart, husets förbrukning, prognosen för solproduktion och eventuella effektavgifter. Sedan skattereduktionen på 60 öre per såld kWh försvann för el som matas in efter 31 december 2025 är det, enligt vår bedömning, styrningen som avgör en stor del av hela systemets ekonomi. Fråga därför i offerten vilken styrning som ingår, vad den kostar per månad och om den är öppen eller låst.
 

@@ -24,14 +24,14 @@
 - [Solcellernas historia – från 1839 till i dag](https://norsolis.com/solcellernas-historia.html): Solcellernas historia från Becquerels upptäckt 1839 och Einsteins fotoelektriska effekt till Bell Labs kiselcell 1954 och dagens solpaneler.
 - [Hur fungerar solceller? Enkel förklaring](https://norsolis.com/sa-fungerar-solceller.html): Hur fungerar solceller? Läs hur solljus blir likström, hur växelriktaren gör växelström och vad som händer med överskottet i elnätet.
 - [Solceller verkningsgrad – teknik och typer](https://norsolis.com/solceller-verkningsgrad.html): Solceller verkningsgrad förklarad: monokristallina, polykristallina och tunnfilm, dagens nivåer och vad som är viktigt när du jämför paneler.
-- [Solceller i Sverige – statistik och utveckling](https://norsolis.com/solceller-i-sverige.html): Solceller i Sverige: från Huvudsta 1984 till 314 579 nätanslutna anläggningar 2025. Officiell statistik, stödens historia och vad som händer nu.
+- [314 579 solcellsanläggningar i Sverige 2025 – statistik](https://norsolis.com/solceller-i-sverige.html): Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar i Sverige, 283 696 av dem under 20 kW – typiska villaanläggningar. Statistik sedan 2016.
 - [Solceller och miljö – klimat, energi, återvinning](https://norsolis.com/solceller-miljo.html): Solceller och miljö: hur snabbt en panel betalar tillbaka energin, vad den består av, hur återvinningen fungerar och vad producentansvaret innebär.
 - [Perovskit solceller, tandem och V2G – framtiden](https://norsolis.com/framtidens-solceller.html): Perovskit solceller och tandemceller slår rekord i labbet. Läs vad som är bevisat, vad som återstår och vad smarta nät och V2G kan betyda.
-- [Smart styrning av solceller och batteri (EMS)](https://norsolis.com/smart-styrning-solceller-batteri.html): Smart styrning (EMS) för solceller och batteri: kvartspriser, egen förbrukning, solprognos, effekttoppar och stödtjänster – och vad du ska fråga om i offerten.
+- [Vad avgör nyttan med smart styrning (EMS) av batteri?](https://norsolis.com/smart-styrning-solceller-batteri.html): Vad smart styrning ger beror på elavtal, nättariff och förbrukning – vi anger ingen siffra. Så fungerar EMS och frågorna du bör ställa i offerten.
 
 ## Länder
 
-- [Solceller i Sverige – statistik och utveckling](https://norsolis.com/solceller-i-sverige.html) (sv-SE): Solceller i Sverige: från Huvudsta 1984 till 314 579 nätanslutna anläggningar 2025. Officiell statistik, stödens historia och vad som händer nu.
+- [314 579 solcellsanläggningar i Sverige 2025 – statistik](https://norsolis.com/solceller-i-sverige.html) (sv-SE): Vid slutet av 2025 fanns 314 579 nätanslutna solcellsanläggningar i Sverige, 283 696 av dem under 20 kW – typiska villaanläggningar. Statistik sedan 2016.
 - [Solceller i Norge – Enova-støtte og deling](https://norsolis.com/no-solceller-i-norge.html) (nb-NO): Solceller i Norge 2026: Enova-støtte på 25 prosent, plusskundeordningen, deling av strøm i borettslag og hvor mye solkraft som er bygget.
 - [Solceller i Danmark – regler, afregning og tal](https://norsolis.com/da-solceller-i-danmark.html) (da-DK): Solceller i Danmark 2026: 172.822 nettilsluttede anlæg, øjebliksafregning, produktionselleverandør og hvad der gælder for andelsboligforeninger.
 - [Aurinkopaneelit Suomessa – taloyhtiö ja vähennys](https://norsolis.com/fi-aurinkopaneelit-suomessa.html) (fi-FI): Aurinkopaneelit Suomessa: kapasiteetti 2025, kotitalousvähennys asennustyöstä ja hyvityslaskenta, jolla taloyhtiö jakaa aurinkosähkön asukkaille.
