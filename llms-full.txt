@@ -5,12 +5,12 @@
 ## Räkna & jämför
 
 - [Solcellskalkyl för villa – räkna på ditt hus | Norsolis](https://norsolis.com/solcellskalkyl.html): Räkna på batteri med solceller för ditt hus: investering efter grönt avdrag, årsnytta och återbetalning med ditt eget elpris. Utan kontaktuppgifter. Metodik och antaganden finns som text på sidan.
-- [Grönt avdrag 2026: solceller 15 %, batteri 50 % – räkneexempel | Norsolis](https://norsolis.com/gront-avdrag-solceller.html): Grönt avdrag för solceller 2026: 15 procent på arbete och material, 50 procent för batteri, tak 50 000 kr. Plus vad som gäller när 60-öringen är borta.
+- [Grönt avdrag 2027: solceller 15 %, batteri 50 % – räkneexempel | Norsolis](https://norsolis.com/gront-avdrag-solceller.html): Grönt avdrag för solceller 2027: 15 procent på arbete och material, 50 procent för batteri, tak 50 000 kr. Plus vad som gäller när 60-öringen är borta.
 - [Jämföra solcellsofferter – checklista för att välja installatör | Norsolis](https://norsolis.com/valja-solcellsinstallator.html): Så väljer du solcellsinstallatör: kontrollera registreringen hos Elsäkerhetsverket, jämför offerter per kW och fråga om certifiering.
 
 ## För villa
 
-- [Vad kostar solceller till villa 2026? Storlek, pris och steg | Norsolis](https://norsolis.com/solceller-villa.html): Solceller på villa: hur stor anläggning du behöver, vad den kostar, grönt avdrag, bygglov, anmälan till elnätet och vad du ska kontrollera innan du köper.
+- [Vad kostar solceller till villa 2027? Storlek, pris och steg | Norsolis](https://norsolis.com/solceller-villa.html): Solceller på villa: hur stor anläggning du behöver, vad den kostar, grönt avdrag, bygglov, anmälan till elnätet och vad du ska kontrollera innan du köper.
 - [Solcellsbatteri 2027 – pris och avdrag | Norsolis](https://norsolis.com/solcellsbatteri.html): Solcellsbatteri: grönt avdrag 50 procent, AC- eller DC-koppling, stödtjänster via aggregator och reservkraft. Batteri till solceller du redan har: när det kan löna sig, växelriktare, anmälan till elnätsbolaget och grönt avdrag 50 procent.
 - [Vanliga frågor om solceller – svar med källor](https://norsolis.com/vanliga-fragor-solceller.html): Vanliga frågor om solceller: kostnad, grönt avdrag, BRF, batterier, strömavbrott, bygglov, livslängd och att sälja överskottsel. Alla svar har källor.
 
@@ -559,14 +559,14 @@ Ett konkret förslag med dimensionering, delningsmodell och kalkyl gör det enkl
 
 ---
 
-## Vad kostar solceller till villa 2026? Storlek, pris och steg | Norsolis
+## Vad kostar solceller till villa 2027? Storlek, pris och steg | Norsolis
 
 Källa: https://norsolis.com/solceller-villa.html
 
 # Solceller på villa – från tak och storlek till färdig anläggning
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-12-21
+**Senast uppdaterad:** 2027-01-01
 
 > **Kort svar: Hur stor solcellsanläggning behöver en villa och vad kostar den?** Det beror på takyta och elanvändning, men Energimyndigheten använder 5 kW som exempel på en rimlig storlek för en vanlig villa. En sådan anläggning kostar ungefär 92 500 kronor inklusive moms före grönt avdrag. Elinstallationen måste göras av ett registrerat elinstallationsföretag. Begär alltid aktuella offerter eftersom priserna varierar.
 
@@ -627,7 +627,7 @@ Priset påverkas av storlek, leverantör, typ av solceller och hur komplicerad i
 
 ## Hur mycket grönt avdrag får en villaägare?
 
-Skattereduktionen för grön teknik ger 15 procent av kostnaden för arbete och material för ett nätanslutet solcellssystem, och 50 procent för batterilager och laddbox. Avdraget dras direkt på fakturan. Taket är 50 000 kronor per person och år. Vid fast pris räknas 97 procent av totalpriset som arbete och material. Detaljerna finns under fliken Ekonomi och stöd. Vill du se vad det kan betyda för ditt hus kan du räkna med egna siffror i [solcellskalkylen](/solcellskalkyl). Resultatet visas direkt, utan kontaktuppgifter.
+Skattereduktionen för grön teknik ger 15 procent av kostnaden för arbete och material för ett nätanslutet solcellssystem, och 50 procent för batterilager och laddbox. Avdraget dras direkt på fakturan. Taket är 50 000 kronor per person och år. Vid fast pris räknas 97 procent av totalpriset som arbete och material. Enligt [Skatteverket](https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik.4.676f4884175c97df4192860.html) är det slutbetalningen som avgör vilket år avdraget gäller. Detaljerna finns under fliken Ekonomi och stöd. Vill du se vad det kan betyda för ditt hus kan du räkna med egna siffror i [solcellskalkylen](/solcellskalkyl). Resultatet visas direkt, utan kontaktuppgifter.
 
 ## Hur lång är återbetalningstiden för solceller på villa?
 
@@ -705,7 +705,7 @@ Få ett förslag på dimensionering och pris för just ditt hus.
 
 ## Källor
 - Energimyndigheten, Hjälp vid jämförelse av leverantörer och anbud (villasystem 2024: 14,7 kr/W, källa IEA-PVPS National Survey Report Sweden 2024; läst 2026-10-22): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vad-ska-jag-tanka-pa-vid-inkop-och-val-av-leverantor/hjalp-vid-jamforelse-av-leverantorer-och-anbud/
-- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2026-10-22): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
+- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2027-01-01): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Boverket, PBL kunskapsbanken – Fasadändring (PBL 9 kap. 15 §, 17 a §, 36–37 §§; senast ändrad 1 juli 2026, läst 2026-10-09): https://www.boverket.se/sv/PBL-kunskapsbanken/lov--byggande/anmalningsplikt/byggnader/fasadandring/
 - Energimyndigheten, Välj en anläggning som passar dina behov: https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/valj-en-anlaggning-som-passar-dina-behov/
 - Energimyndigheten, Hjälp vid jämförelse av leverantörer och anbud (pris 2024, tre offerter): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vad-ska-jag-tanka-pa-vid-inkop-och-val-av-leverantor/hjalp-vid-jamforelse-av-leverantorer-och-anbud/
@@ -715,7 +715,7 @@ Få ett förslag på dimensionering och pris för just ditt hus.
 - Energimyndigheten, Så undersöker du taket (läst 2026-12-12): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-taket/
 - Energimyndigheten, Bättre ekonomi med rätt anläggningsstorlek (hämtad 2026-12-12): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/battre-ekonomi-med-ratt-anlaggningsstorlek/
 - Energimyndigheten, Hjälp vid jämförelse av leverantörer och anbud (slutbesiktning, uppdaterad 2026-03-27, läst 2026-12-13): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vad-ska-jag-tanka-pa-vid-inkop-och-val-av-leverantor/hjalp-vid-jamforelse-av-leverantorer-och-anbud/
-- Skatteverket, Så fungerar skattereduktionen för grön teknik (15 % och 50 000 kr läst 2026-12-12): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
+- Skatteverket, Så fungerar skattereduktionen för grön teknik (15 % och 50 000 kr läst 2027-01-01): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Skatteverket, Så fungerar skattereduktionen för grön teknik: https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Elsäkerhetsverket, Installera din solcellsanläggning: https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-solceller/installera-din-solcellsanlaggning/
 - Ei, Mikroproduktion av el: https://ei.se/konsument/el/mikroproduktion-av-el
@@ -929,16 +929,16 @@ Vill du se hur ett batteri passar ihop med era solceller och er elanvändning?
 
 ---
 
-## Grönt avdrag 2026: solceller 15 %, batteri 50 % – räkneexempel | Norsolis
+## Grönt avdrag 2027: solceller 15 %, batteri 50 % – räkneexempel | Norsolis
 
 Källa: https://norsolis.com/gront-avdrag-solceller.html
 
-# Grönt avdrag solceller 2026 – regler, belopp och övrig ekonomi
+# Grönt avdrag solceller 2027 – regler, belopp och övrig ekonomi
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-10-22
+**Senast uppdaterad:** 2027-01-01
 
-> **Kort svar: Hur mycket är grönt avdrag för solceller 2026?** Grönt avdrag för solceller är 15 procent av kostnaden för arbete och material. Vid fast pris räknas 97 procent som arbete och material, så avdraget blir i praktiken 14,55 procent av totalpriset. Taket är 50 000 kronor per person och år. Skattereduktionen för mikroproduktion, 60-öringen, slopades från och med den 1 januari 2026.
+> **Kort svar: Hur mycket är grönt avdrag för solceller 2027?** Grönt avdrag för solceller är 15 procent av kostnaden för arbete och material. Vid fast pris räknas 97 procent som arbete och material, så avdraget blir i praktiken 14,55 procent av totalpriset. Taket är 50 000 kronor per person och år. Skattereduktionen för mikroproduktion, 60-öringen, slopades från och med den 1 januari 2026.
 
 ### Grönt avdrag i korthet
 
@@ -948,7 +948,7 @@ Källa: https://norsolis.com/gront-avdrag-solceller.html
 | Batteri (lagring av egenproducerad el) | 50 % | 48,5 % av totalpriset |
 | Laddningspunkt för elfordon | 50 % | 48,5 % av totalpriset |
 
-Tak: 50 000 kr per person och år. Källa: Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2026-10-22).
+Tak: 50 000 kr per person och år. Källa: Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2027-01-01).
 
 ### Fakta i korthet
 
@@ -960,7 +960,7 @@ Tak: 50 000 kr per person och år. Källa: Skatteverket, Så fungerar skatteredu
 | 60-öringen | Slopad från 1 januari 2026 | Skatteverket / Riksdagen SkU17 | 2025-05-15 |
 <!-- /AEO -->
 
-Det gröna avdraget för solceller är det viktigaste statliga stödet för privatpersoner som installerar solceller 2026. Formellt heter det skattereduktion för grön teknik. På den här sidan går vi igenom vad som gäller hösten 2026 enligt Skatteverket, vad som har ändrats de senaste åren och vilka andra ekonomiska faktorer som påverkar kalkylen. Reglerna kontrollerades den 7 oktober 2026. Kontrollera alltid Skatteverkets webbplats innan du fattar beslut.
+Det gröna avdraget för solceller är det viktigaste statliga stödet för privatpersoner som installerar solceller 2027. Formellt heter det skattereduktion för grön teknik. På den här sidan går vi igenom vad som gäller januari 2027 enligt Skatteverket, vad som har ändrats de senaste åren och vilka andra ekonomiska faktorer som påverkar kalkylen. Reglerna för grönt avdrag kontrollerades den 1 januari 2027. Kontrollera alltid Skatteverkets webbplats innan du fattar beslut.
 
 ## Hur mycket ger grönt avdrag?
 
@@ -1016,7 +1016,7 @@ Det gröna avdraget gäller inte föreningen. Energimyndigheten skriver att bara
 
 ## Vanliga frågor om grönt avdrag
 
-**Hur mycket är grönt avdrag för solceller 2026?**
+**Hur mycket är grönt avdrag för solceller 2027?**
 15 procent av kostnaden för arbete och material, i praktiken 14,55 procent av totalpriset vid fast pris. Taket är 50 000 kronor per person och år.
 
 **Kan två personer i samma hushåll få avdrag?**
@@ -1033,7 +1033,7 @@ Gör en första uppskattning i [solcellskalkylen](/solcellskalkyl). Den räknar 
 
 
 ## Källor
-- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2026-10-22): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
+- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2027-01-01): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Skatteverket, Grön teknik: https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik
 - Skatteverket, Så fungerar skattereduktionen för grön teknik: https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Skatteverket, Godkända arbeten – grön teknik: https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/godkandaarbetengronteknik.html
