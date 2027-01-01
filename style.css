@@ -43,6 +43,8 @@ table.sumtbl th:nth-child(2){width:40%}
 table.sumtbl th:nth-child(3){width:34%}
 table.sumtbl td,table.sumtbl th{hyphens:auto}
 #brandcell{scroll-margin-top:80px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap table{margin:0}
 .ctabox.big{display:block;background:#fff7e0;border:2px solid var(--y)}.ctabox.big h2{margin-top:0}
 .stegind{font-weight:700;color:var(--g);margin:18px 0 0}.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
 form label.c{align-items:flex-start}form label.c input{margin-top:5px}form h2{margin-top:20px}
