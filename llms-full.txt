@@ -11,8 +11,7 @@
 ## För villa
 
 - [Vad kostar solceller till villa 2026? Storlek, pris och steg | Norsolis](https://norsolis.com/solceller-villa.html): Solceller på villa: hur stor anläggning du behöver, vad den kostar, grönt avdrag, bygglov, anmälan till elnätet och vad du ska kontrollera innan du köper.
-- [Solcellsbatteri 2026 – pris och avdrag | Norsolis](https://norsolis.com/solcellsbatteri.html): Solcellsbatteri: grönt avdrag 50 procent, AC- eller DC-koppling, stödtjänster via aggregator och reservkraft.
-- [Batteri till befintliga solceller – när det kan löna sig | Norsolis](https://norsolis.com/batteri-till-befintliga-solceller.html): Batteri till solceller du redan har: när det kan löna sig, växelriktare, anmälan till elnätsbolaget och grönt avdrag 50 procent.
+- [Solcellsbatteri 2027 – pris och avdrag | Norsolis](https://norsolis.com/solcellsbatteri.html): Solcellsbatteri: grönt avdrag 50 procent, AC- eller DC-koppling, stödtjänster via aggregator och reservkraft. Batteri till solceller du redan har: när det kan löna sig, växelriktare, anmälan till elnätsbolaget och grönt avdrag 50 procent.
 - [Vanliga frågor om solceller – svar med källor](https://norsolis.com/vanliga-fragor-solceller.html): Vanliga frågor om solceller: kostnad, grönt avdrag, BRF, batterier, strömavbrott, bygglov, livslängd och att sälja överskottsel. Alla svar har källor.
 
 ## För BRF
@@ -723,19 +722,18 @@ Få ett förslag på dimensionering och pris för just ditt hus.
 
 - Skatteverket, Mikroproduktion av förnybar el – privatbostad: https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html
 
-
 ---
 
-## Solcellsbatteri 2026 – pris och avdrag | Norsolis
+## Solcellsbatteri 2027 – pris och avdrag | Norsolis
 
 Källa: https://norsolis.com/solcellsbatteri.html
 
 # Solcellsbatteri – så fungerar energilagring med solceller
 
 <!-- AEO -->
-**Senast uppdaterad:** 2026-12-23
+**Senast uppdaterad:** 2027-01-01
 
-> **Kort svar: Kan jag lägga till batteri till befintliga solceller?** Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs hela guiden om batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
+> **Kort svar: Kan jag lägga till batteri till befintliga solceller?** Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs mer om batteri till befintliga solceller](https://norsolis.com/solcellsbatteri.html#batteri-till-befintliga-solceller).
 
 > **Kort svar: Vad kostar ett solcellsbatteri och hur stort är avdraget?** Det finns ingen officiell prisstatistik för hembatterier i Sverige. Publicerade paketpriser från namngivna installatörer, lästa 2026-12-23, ligger på 3 190–10 334 kronor per kWh efter grönt avdrag (se Publicerade priser). ChargeBuddy är läst 2026-11-24 och ingår inte i spannet. Priset beror på kapacitet (kWh), växelriktare, installation och om reservkraft ingår. Skattereduktionen för grön teknik ger 50 procent av kostnaden för arbete och material vid installation av system för lagring av egenproducerad el, inom taket på 50 000 kronor per person och år. Vid fast pris räknas 97 procent av totalpriset som arbete och material, alltså i praktiken 48,5 procent av totalpriset, högst 50 000 kronor per person och år (Skatteverket).
 
@@ -743,14 +741,14 @@ Källa: https://norsolis.com/solcellsbatteri.html
 
 | Uppgift | Värde | Källa | Datum |
 |---|---|---|---|
-| Grönt avdrag batteri | 50 % av arbete och material | Skatteverket | läst 2026-10-22 |
-| Tak för avdraget | 50 000 kr per person och år | Skatteverket | läst 2026-10-22 |
+| Grönt avdrag batteri | 50 % av arbete och material | Skatteverket | läst 2027-01-01 |
+| Tak för avdraget | 50 000 kr per person och år | Skatteverket | läst 2027-01-01 |
 | Stödtjänster | Endast via BSP | Svenska kraftnät | läst 2026-12-01 |
 <!-- /AEO -->
 
 Ett solcellsbatteri lagrar el som solcellerna producerar men som inte används just då, så att den kan användas senare. Batterier har på kort tid blivit en självklar del av många solcellsaffärer. Enligt Svensk Solenergi erbjuder i princip alla solcellsinstallatörer i dag batterilösningar, och en majoritet av anläggningarna installeras som hybridanläggningar med både solceller och batteri. Här går vi igenom vad ett batteri kan göra, vad det finns för stöd och vad du bör tänka på.
 
-## Vad kostar ett solcellsbatteri 2026?
+## Vad kostar ett solcellsbatteri 2027?
 
 Det finns ingen officiell prisstatistik för hembatterier i Sverige. Publicerade paketpriser från namngivna installatörer, lästa 2026-12-23, ligger på 3 190–10 334 kronor per kWh efter grönt avdrag. ChargeBuddy är läst 2026-11-24 och ingår inte i spannet. Priset beror på kapacitet (kWh), växelriktare, installation och om reservkraft ingår. Grönt avdrag ger 50 procent av kostnaden för arbete och material. Vid fast pris räknas 97 procent av totalpriset som arbete och material, alltså i praktiken 48,5 procent av totalpriset, högst 50 000 kronor per person och år (Skatteverket). Jämför offerter i kronor per kWh lagringskapacitet.
 
@@ -784,7 +782,35 @@ PowerUp Electrics visar priset efter 50 procent grönt avdrag. Ordet från betyd
 
 ## Kan jag lägga till batteri till befintliga solceller?
 
-Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs hela guiden om batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
+Ja, det går ofta. Avdraget gäller system för lagring av egenproducerad el, så du behöver egen elproduktion som solceller (Skatteverket). En växelriktare utan batterifunktion kan inte antas styra ett batteri, så be installatören kontrollera om den kan sitta kvar eller behöver bytas, och ta med det i offerten. [Läs mer om batteri till befintliga solceller](https://norsolis.com/solcellsbatteri.html#batteri-till-befintliga-solceller).
+
+Skatteverket skriver att skattereduktion för lagring inte kan medges innan egenproduktionen är färdig. Batterierna ska vara kopplade till redan installerade solceller, eller så görs båda installationerna samtidigt. Avdraget för lagring är en egen skattereduktion, 50 procent av arbete och material, skild från avdraget för solceller som är 15 procent. Taket 50 000 kronor per person gäller för all grön teknik under samma år. Sitter solcellerna sedan ett tidigare år och batteriet installeras och slutbetalas ett senare år, räknas batteriet mot det årets tak. Görs båda installationerna samma år delar de på samma tak. Uppgifterna är lästa hos Skatteverket 2027-01-01.
+
+### Väg till batteri beroende på växelriktare
+
+Hybridväxelriktare: batteri på likströmssidan. Energimyndighetens översikt från 2019 beskriver en hybridväxelriktare som även kan ladda upp och ladda ur ett batteri. I RISE provning 2021 satt batteriet på likströmssidan. Vanlig nätväxelriktare: tillägg med egen batteriväxelriktare på växelströmssidan. Energy Policy WA kallar den vägen AC-koppling. Mikroväxelriktare: Energy Policy WA tar upp AC-kopplat batteri så att mikroväxelriktarna kan sitta kvar. Energimyndighetens översikt från 2019 säger inte hur ett batteri läggs till. Installatören kontrollerar anläggningen.
+
+### När kan det löna sig att lägga till ett batteri?
+
+Det finns ingen generell återbetalningstid. Energimyndigheten skriver att det blir mycket kostsamt att lagra så mycket att du inte längre behöver el från nätet. Elsäkerhetsverket skriver att solceller och batteri kan göra hushållet självförsörjande en stor del av året. De två formuleringarna gäller olika nivåer. Skatteverket: skattereduktionen för mikroproduktion (60 öre per kWh, högst 18 000 kronor) gäller el inmatad före 1 januari 2026, och inte därefter. Energimyndigheten skriver att de flesta produkter kommer med 10 års garanti, med vissa förväntade kapacitetsreduktioner.
+
+RISE Rapport 2026:94 gäller solceller och batteri som installeras samtidigt i typvillor, inte eftermontering: solcellsdelen står för den största besparingen när batteriet styrs för egenanvändning eller effekttoppar, och batteriinvesteringen förlänger då i många fall återbetalningstiden, ofta till över 15 år utan investeringsstöd. Rapporten bedömer att investeringen i batterilager kan bli ekonomiskt konkurrenskraftig med dagens skattereduktion för grön teknik, men att nyttan beror i hög grad på dimensionering och styrning.
+
+### AC- eller DC-koppling när batteriet läggs till i efterhand
+
+Hybridväxelriktare kan ladda och ladda ur ett batteri (Energimyndigheten/RISE 2019-11-21). I RISE provning 2021 satt ett batteri på likströmssidan. Samma översikt beskriver batterisystem som tillägg till en traditionell strängväxelriktare. Energy Policy WA kallar det AC-koppling och skriver att den är något mindre effektiv. Svenska källor anger ingen procentsiffra. Översikten säger inte hur batteri läggs till mikroväxelriktare. Det gör det australiska faktabladet.
+
+### Exempel som tillverkarna själva beskriver
+
+Sonnen skriver att en sonnenBatterie kan läggas till solceller som redan sitter, och att de befintliga solpanelerna och solcellsväxelriktaren inte behöver ändras. SMA skriver att Sunny Boy Storage 3.7, 5.0 och 6.0 är AC-kopplade och kan eftermonteras. Tesla skriver att Powerwall 3 kan installeras tillsammans med befintlig AC-kopplad solel. Vi anger inga priser och jämför inte fabrikaten.
+
+### Vad installatören behöver veta
+
+Ta fram växelriktarens fabrikat och modell. SMA skriver att växelriktaren känns igen på typskylten. Elsäkerhetsverket nämner dokumentation, märkning och att räddningstjänsten kan behöva uppgifter om batterikemi, spänning och hur energilagret kopplas bort. Skatteverkets sidor säger inte vilken procentsats som gäller om växelriktaren byts senare enbart för att lägga till batteri. Hur garantin på den befintliga växelriktaren påverkas går inte att säga generellt.
+
+### Räkneexempel: så räknas grönt avdrag på din batterioffert
+
+Exemplet visar hur grönt avdrag räknas på den offert du faktiskt får, enligt Skatteverkets regler lästa 2027-01-01. Vid fast pris räknas 97 procent av totalpriset som arbete och material. Skattereduktionen är 50 procent av underlaget, i praktiken 48,5 procent av totalpriset, högst 50 000 kronor per person och år. Taket nås när underlaget är 100 000 kronor, vilket vid fast pris motsvarar cirka 103 093 kronor. Ingen årlig besparing, återbetalningstid eller pris per kilowattimme ingår.
 
 ## Vad kan ett solcellsbatteri användas till?
 
@@ -829,7 +855,15 @@ En BRF kan också installera batterier, men grönt avdrag gäller inte för för
 
 ## Vad gäller för säkerhet och installation?
 
-Ett batteri är en del av elanläggningen. Elinstallationen ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket för verksamhetstypen Elproduktionsanläggningar. Elsäkerhetsverket skriver att en skriftlig föranmälan ska göras till elnätsbolaget innan installationsarbetet påbörjas, och att färdiganmälan görs av elinstallationsföretaget. Ellevio skriver att anmälan gäller när batteriet ska mata in el eller användas för stödtjänster, också till befintliga solceller, men att ett batteri som enbart tar emot el och inte matar in inte behöver anmälas hos Ellevio. Installatören stämmer av med ditt bolag.
+Ett batteri är en del av elanläggningen. Elinstallationen ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket för verksamhetstypen Elproduktionsanläggningar.
+
+### Brandcell om batteriet är större än 20 kWh
+
+Boverket skriver att ett energilager med batterier som har en kapacitet större än 20 kWh som utgångspunkt ska vara en egen brandcell (BFS 2024:7, 5 kap. 26 §). Gränsen gäller den sammanlagda kapaciteten i utrymmet. Lagret får ligga i samma brandcell som ett annat utrymme, till exempel garaget i ett småhus, om en brand bara kan väntas få begränsade konsekvenser för utrymningen. Utrymmet ska dessutom kunna brandgasventileras (BFS 2024:7, 8 kap. 11 §). Om lagret ansluter till en invändig utrymningspassage som betjänar ett annat utrymme krävs brandsluss (5 kap. 38 §). Vid ändring av en befintlig byggnad gäller kraven den ändrade delen och får anpassas. Föreskriften trädde i kraft den 1 juli 2025.
+
+### Anmälan till elnätsbolaget
+
+Elsäkerhetsverket skriver att en skriftlig föranmälan ska göras till elnätsbolaget innan installationsarbetet påbörjas, och att färdiganmälan görs av elinstallationsföretaget. Ellevio skriver att anmälan ska göras av installatören när batteriet ska mata in el eller användas för stödtjänster, också till befintliga solceller. Ett batteri som bara tar emot el och inte matar in behöver enligt Ellevio inte anmälas. Hos Ellevio är det installatören som skickar in anmälan. Installatören stämmer av med ditt bolag.
 
 ## Vanliga frågor om solcellsbatterier
 
@@ -862,7 +896,7 @@ Vill du se hur ett batteri passar ihop med era solceller och er elanvändning?
 
 
 ## Källor
-- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2026-10-22): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
+- Skatteverket, Så fungerar skattereduktionen för grön teknik (läst 2027-01-01): https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik
 - Svensk Solenergi, Solstatistik 2025: https://svensksolenergi.se/solstatistik-2025/
 - Elsäkerhetsverket, Installera din solcellsanläggning (energilager): https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-solceller/installera-din-solcellsanlaggning/
 - Energy Policy WA, Customers with existing solar systems (faktablad, september 2025): https://www.wa.gov.au/media/156138/download?inline=
@@ -883,6 +917,14 @@ Vill du se hur ett batteri passar ihop med era solceller och er elanvändning?
 
 - Svenska kraftnät, 15 minuters handelsperiod införd (1 oktober 2025): https://www.svk.se/press-och-nyheter/nyheter/elmarknad-allmant/2025/svenska-kraftnat-bekraftar-inforandet-av-15-minuters-handelsperiod-over-elomradesgranser-pa-dagen-fore-marknaden/
 - Skatteverket, Mikroproduktion av förnybar el – privatbostad: https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html
+- Elsäkerhetsverket, Installation av batterilager (läst 2026-11-11): https://elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-batterilager
+- sonnen, sonnenBatterie (läst 2026-11-13): https://sonnengroup.com/faq/
+- SMA, Sunny Boy Storage (läst 2026-11-13): https://files.sma.de/downloads/SBSxx-10-DS-en-31.pdf
+- Tesla, Powerwall 3 (läst 2026-11-13): https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/SystemDesign/en-us/GUID-23D242D1-8D65-47B9-9118-57002FFD84D2.html
+- SMA, typskylt (läst 2026-11-13): https://files.sma.de/downloads/SB_SMC-BEN092840.pdf
+- RISE Rapport 2026:94 (öppnad 19 november 2026): https://ri.diva-portal.org/smash/get/diva2:2101083/FULLTEXT02.pdf
+- Boverket, BFS 2024:7: https://rinfo.boverket.se/BFS2024-7/pdf/BFS2024-7.pdf
+- Boverket, Krav på indelning i brandceller (läst 2026-11-13): https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/brandskydd/spridning-inom-byggnad/brandcellsindelning/
 
 
 ---
@@ -1360,7 +1402,7 @@ Delvis. Avdrag får göras för den andel av solelen som säljs i momspliktig ve
 ## Hur fungerar tekniken och driften?
 
 **Får jag el vid ett strömavbrott?**
-Inte med en vanlig nätansluten anläggning. Den kopplar ner av säkerhetsskäl. Det krävs batteri, styrelektronik, brytare mot nätet och en växelriktare som klarar ö-drift. Läs mer i guiden [Batteri till befintliga solceller](https://norsolis.com/batteri-till-befintliga-solceller.html).
+Inte med en vanlig nätansluten anläggning. Den kopplar ner av säkerhetsskäl. Det krävs batteri, styrelektronik, brytare mot nätet och en växelriktare som klarar ö-drift. Läs mer i guiden [Batteri till befintliga solceller](https://norsolis.com/solcellsbatteri.html#batteri-till-befintliga-solceller).
 
 **Hur mycket el ger solceller i Sverige?**
 Enligt Energimyndigheten ger 1 kW runt 800–1 100 kWh per år i söderläge med 30–50 graders lutning och utan skuggning.
@@ -1880,26 +1922,3 @@ Det beror på elavtal, förbrukning, nättariff och marknaden för stödtjänste
 - Ei, Ei upphäver föreskrifterna om utformning av nättariffer (17 juni 2026): https://ei.se/om-oss/nyheter/2026/2026-06-17-ei-upphaver-foreskrifterna-om-utformning-av-nattariffer
 - Ei, Mikroproduktion av el (aggregator, odaterad): https://ei.se/konsument/el/mikroproduktion-av-el
 - Energimyndigheten, Välj en anläggning som passar dina behov (reservkraft, odaterad): https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/valj-en-anlaggning-som-passar-dina-behov/
-
----
-
-## Batteri till befintliga solceller – när det kan löna sig | Norsolis
-
-Källa: https://norsolis.com/batteri-till-befintliga-solceller.html
-
-# Batteri till befintliga solceller
-
-**Senast uppdaterad:** 2026-11-20
-
-Sidan är för villaägare som redan har solceller. Ingen generell återbetalningstid anges.
-
-Elsäkerhetsverket skriver att ett energilager i villa eller radhus främst flyttar el från dag till natt och kan kapa effekttoppar, och att nättjänster via en aggregator kan bidra till att täcka kostnaden. Boverket skriver att det kostar mer att köpa el än du får när du säljer, och att lagringen snarare räcker resten av dygnet eller möjligen veckan. Energimyndigheten skriver att det blir mycket kostsamt att lagra så mycket att hushållet inte längre behöver el från nätet. Elsäkerhetsverket skriver också att solceller och batteri kan göra hushållet självförsörjande en stor del av året. Skatteverket: skattereduktionen för mikroproduktion (60 öre per kWh, högst 18 000 kronor) gäller el inmatad före 1 januari 2026, och inte därefter.
-
-Hybridväxelriktare kan ladda och ladda ur ett batteri (Energimyndigheten/RISE 2019-11-21). I RISE provning 2021 satt ett batteri på likströmssidan. Samma översikt beskriver batterisystem som tillägg till en traditionell strängväxelriktare. Energy Policy WA kallar det AC-koppling och skriver att den är något mindre effektiv. Svenska källor anger ingen procentsiffra. Översikten säger inte hur batteri läggs till mikroväxelriktare. Det gör det australiska faktabladet.
-
-Elsäkerhetsverket: skriftlig föranmälan till elnätsbolaget innan arbetet påbörjas. Färdiganmälan görs av elinstallationsföretaget. Ellevio: anmälan av installatören när batteriet ska mata in el eller användas för stödtjänster, också till befintliga solceller. Ett batteri som bara tar emot el och inte matar in behöver enligt Ellevio inte anmälas. Installatören ska vara registrerad för Elproduktionsanläggningar.
-
-Skatteverket, läst 2026-11-11: 50 procent av arbete och material för lagring, tak 50 000 kronor per person och år. Vid fast pris räknas 97 procent som arbete och material. Batterierna ska vara kopplade till redan installerade solceller, eller installeras samtidigt. Sidorna säger inte vilken procentsats som gäller om växelriktaren byts senare enbart för batteriet. I formuläret för villa väljer du Batteri. Upp till tre installatörer kan kontakta dig.
-
-RISE Rapport 2026:94 gäller solceller och batteri som installeras samtidigt i typvillor, inte eftermontering: solcellsdelen står för den största besparingen när batteriet styrs för egenanvändning eller effekttoppar, och batteriinvesteringen förlänger då i många fall återbetalningstiden, ofta till över 15 år utan investeringsstöd. Rapporten bedömer att investeringen i batterilager kan bli ekonomiskt konkurrenskraftig med dagens skattereduktion för grön teknik, men att nyttan beror i hög grad på dimensionering och styrning. Räkneexemplet visar hur grönt avdrag räknas på offerten vid fast pris, i praktiken 48,5 procent av totalpriset (0,50 × 0,97), högst 50 000 kronor per person och år, utan typpris eller återbetalningstid för eftermontering.
-
