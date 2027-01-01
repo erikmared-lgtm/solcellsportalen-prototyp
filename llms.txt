@@ -5,12 +5,12 @@
 ## Räkna & jämför
 
 - [Solcellskalkyl för villa – räkna på ditt hus | Norsolis](https://norsolis.com/solcellskalkyl.html): Räkna på batteri med solceller för ditt hus: investering efter grönt avdrag, årsnytta och återbetalning med ditt eget elpris. Utan kontaktuppgifter. Metodik och antaganden finns som text på sidan.
-- [Grönt avdrag 2026: solceller 15 %, batteri 50 % – räkneexempel | Norsolis](https://norsolis.com/gront-avdrag-solceller.html): Grönt avdrag för solceller 2026: 15 procent på arbete och material, 50 procent för batteri, tak 50 000 kr. Plus vad som gäller när 60-öringen är borta.
+- [Grönt avdrag 2027: solceller 15 %, batteri 50 % – räkneexempel | Norsolis](https://norsolis.com/gront-avdrag-solceller.html): Grönt avdrag för solceller 2027: 15 procent på arbete och material, 50 procent för batteri, tak 50 000 kr. Plus vad som gäller när 60-öringen är borta.
 - [Jämföra solcellsofferter – checklista för att välja installatör | Norsolis](https://norsolis.com/valja-solcellsinstallator.html): Så väljer du solcellsinstallatör: kontrollera registreringen hos Elsäkerhetsverket, jämför offerter per kW och fråga om certifiering.
 
 ## För villa
 
-- [Vad kostar solceller till villa 2026? Storlek, pris och steg | Norsolis](https://norsolis.com/solceller-villa.html): Solceller på villa: hur stor anläggning du behöver, vad den kostar, grönt avdrag, bygglov, anmälan till elnätet och vad du ska kontrollera innan du köper.
+- [Vad kostar solceller till villa 2027? Storlek, pris och steg | Norsolis](https://norsolis.com/solceller-villa.html): Solceller på villa: hur stor anläggning du behöver, vad den kostar, grönt avdrag, bygglov, anmälan till elnätet och vad du ska kontrollera innan du köper.
 - [Solcellsbatteri 2027 – pris och avdrag | Norsolis](https://norsolis.com/solcellsbatteri.html): Solcellsbatteri: ingen officiell prisstatistik. Publicerade installatörspriser lästa 2026-12-23: 3 190–10 334 kr/kWh efter grönt avdrag. ChargeBuddy är läst 2026-11-24 och ingår inte i spannet. Grönt avdrag 50 procent, AC- eller DC-koppling, stödtjänster via aggregator och reservkraft. Batteri till solceller du redan har: när det kan löna sig, växelriktare, anmälan till elnätsbolaget och grönt avdrag 50 procent.
 - [Vanliga frågor om solceller – svar med källor](https://norsolis.com/vanliga-fragor-solceller.html): Vanliga frågor om solceller: kostnad, grönt avdrag, BRF, batterier, strömavbrott, bygglov, livslängd och att sälja överskottsel. Alla svar har källor.
 
